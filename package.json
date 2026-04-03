@@ -21,7 +21,7 @@
   "license": "MIT",
   "devDependencies": {
     "@electron/notarize": "^3.1.0",
-    "electron": "^38.1.0",
+    "electron": "^39.8.5",
     "electron-builder": "^26.0.20",
     "eslint": "^8.50.0",
     "eslint-config-standard": "^17.1.0",
